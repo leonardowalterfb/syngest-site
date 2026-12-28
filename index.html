@@ -1,344 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="SYNGEST — tecnologia que conecta a gestão esportiva. Gestão de equipes, turmas, clubes, campeonatos e organizações em um só lugar." />
-  <title>SYNGEST | Tecnologia que conecta a gestão esportiva</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SYNGEST | Gestão de turmas e equipes de futebol</title>
+  <meta name="description" content="Organize atletas, jogos, presenças, mensalidades e finanças com a SYNGEST. Conheça a gestão de turmas de futebol e equipes amadoras.">
+  <meta name="theme-color" content="#07111f">
+  <link rel="canonical" href="https://www.syngest.tec.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SYNGEST — Seu futebol organizado. Sua gestão sob controle.">
+  <meta property="og:description" content="Uma plataforma para organizar turmas e equipes de futebol, dentro e fora de campo.">
+  <meta property="og:url" content="https://www.syngest.tec.br/">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <header class="header" id="topo">
-    <div class="container nav">
-      <a class="brand" href="#topo" aria-label="SYNGEST">
-        <img src="logo-syngest-header.png" alt="SYNGEST — Gestão Esportiva">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="SYNGEST, início">
+        <span class="brand-fallback"><span class="brand-mark">S</span><span>SYNGEST<small>GESTÃO ESPORTIVA</small></span></span>
+        <img src="logo-syngest-header.png" alt="SYNGEST — Gestão Esportiva" class="brand-image" hidden>
       </a>
-
-      <nav class="desktop-nav">
+      <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
         <a href="#solucoes">Soluções</a>
+        <a href="#recursos">Recursos</a>
         <a href="#como-funciona">Como funciona</a>
-        <a href="#beneficios">Benefícios</a>
-        <a href="#publico">Para quem é</a>
-        <a href="#sobre">Sobre</a>
+        <a href="#faq">Dúvidas</a>
+        <div class="nav-mobile-actions">
+          <a class="button button-outline" href="https://sistema-futebol-front.onrender.com/" target="_blank" rel="noopener noreferrer">Acessar sistema</a>
+          <a class="button button-primary" data-demo href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Solicitar demonstração</a>
+        </div>
       </nav>
-
-<div class="header-actions">
-  <a
-    class="btn btn-outline"
-    href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Solicitar demonstração
-  </a>
-
-  <a
-    class="btn btn-primary"
-    href="https://sistema-futebol-front.onrender.com/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Acessar sistema
-  </a>
-</div>
-
-      <button class="menu-btn" aria-label="Abrir menu">☰</button>
+      <div class="header-actions">
+        <a href="https://sistema-futebol-front.onrender.com/" class="text-link" target="_blank" rel="noopener noreferrer">Acessar sistema <span aria-hidden="true">↗</span></a>
+        <a href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o." data-demo class="button button-primary header-demo" target="_blank" rel="noopener noreferrer">Solicitar demonstração <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-glow glow-one"></div>
-      <div class="hero-glow glow-two"></div>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow"><span></span> TECNOLOGIA PARA O ESPORTE</span>
-          <h1>Gestão esportiva <strong>mais simples, conectada e inteligente.</strong></h1>
-          <p class="hero-text">
-            A SYNGEST reúne equipes, atletas, turmas, pagamentos, campeonatos,
-            relatórios e organização em uma única plataforma.
-          </p>
-          
-<div class="hero-actions">
-  <a class="btn btn-primary" href="#solucoes">
-    Conheça a plataforma <span>→</span>
-  </a>
-
-  <a
-    class="btn btn-ghost"
-    href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Solicitar demonstração
-  </a>
-</div>
-
-          <div class="hero-proof">
-            <div><b>01</b><span>Uma plataforma</span></div>
-            <div><b>∞</b><span>Possibilidades</span></div>
-            <div><b>24/7</b><span>Acesso online</span></div>
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Tecnologia para o futebol</p>
+          <h1 id="hero-title">Seu futebol organizado.<br><strong>Sua gestão sob controle.</strong></h1>
+          <p class="hero-description">Chega de listas espalhadas e controles manuais. Organize atletas, jogos, finanças e informações da sua turma ou equipe em uma única plataforma.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" data-demo href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Solicitar demonstração <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#solucoes">Conhecer soluções <span aria-hidden="true">↓</span></a>
           </div>
+          <ul class="hero-benefits" aria-label="Benefícios">
+            <li><span aria-hidden="true">✓</span> Acesso online</li>
+            <li><span aria-hidden="true">✓</span> Gestão centralizada</li>
+            <li><span aria-hidden="true">✓</span> Dois modos de gestão</li>
+          </ul>
         </div>
 
-        <div class="hero-visual">
-          <div class="dashboard-wrap">
-          <div class="dashboard-frame">
-            <div class="dashboard-top">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="dashboard-title">SYNGEST • Dashboard demonstrativo</span>
+        <div class="product-visual">
+          <div class="visual-top">
+            <span>CONHEÇA A PLATAFORMA</span>
+            <div class="demo-label"><span aria-hidden="true"></span> Dados ilustrativos</div>
+          </div>
+          <div class="dashboard" aria-label="Prévia ilustrativa da plataforma">
+            <div class="dashboard-chrome">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span>SYNGEST / Visão geral</span>
+              <span class="demo-environment">DEMONSTRAÇÃO</span>
             </div>
-            <div class="dashboard-body">
-              <aside>
-                <div class="mini-logo">S</div>
-                <span class="active">⌂ Início</span>
-                <span>♙ Equipes</span>
-                <span>◉ Atletas</span>
-                <span>▣ Pagamentos</span>
-                <span>◌ Despesas</span>
-                <span>🏆 Campeonatos</span>
-                <span>▥ Relatórios</span>
+            <div class="dashboard-layout">
+              <aside class="dashboard-nav" aria-label="Exemplo de módulos">
+                <div class="dash-logo"><span>S</span> SYNGEST</div>
+                <span class="dash-nav-item selected">▦ <span>Painel</span></span>
+                <span class="dash-nav-item">♙ <span>Atletas</span></span>
+                <span class="dash-nav-item">▣ <span>Jogos</span></span>
+                <span class="dash-nav-item">R$ <span>Financeiro</span></span>
+                <span class="dash-nav-item">▤ <span>Relatórios</span></span>
+                <div class="dash-group"><span>●</span> Gestão da turma</div>
               </aside>
-              <div class="dash-content">
-                <div class="dash-heading">
-                  <div><small>Visão geral</small><h3>Bem-vindo à SYNGEST</h3></div>
-                  <span class="season">Temporada 2026</span>
+              <div class="dashboard-main">
+                <div class="dash-head">
+                  <div><span class="dash-kicker">Visão geral</span><h2>Seu futebol, em números.</h2></div>
+                  <span class="dash-period">Este mês</span>
                 </div>
-                <div class="stats">
-                  <div class="stat blue"><small>Atletas</small><strong>120</strong><span>+12% este mês</span></div>
-                  <div class="stat green"><small>Receitas</small><strong>R$ 12.450</strong><span>+8,4%</span></div>
-                  <div class="stat red"><small>Despesas</small><strong>R$ 3.280</strong><span>+2,1%</span></div>
-                  <div class="stat dark"><small>Saldo</small><strong>R$ 9.170</strong><span>Atualizado</span></div>
+                <div class="mode-switch" role="group" aria-label="Mudar exemplo de painel">
+                  <button type="button" class="mode-button active" data-mode="mensalistas" aria-pressed="true">Mensalistas</button>
+                  <button type="button" class="mode-button" data-mode="equipe" aria-pressed="false">Equipe amadora</button>
                 </div>
-                <div class="dash-lower">
-                  <div class="chart-card">
-                    <div class="card-title"><b>Receitas x Despesas</b><span>2026</span></div>
-                    <div class="chart">
-                      <i style="height:52%"></i><i style="height:74%"></i><i style="height:46%"></i>
-                      <i style="height:82%"></i><i style="height:60%"></i><i style="height:91%"></i>
-                      <i style="height:69%"></i><i style="height:78%"></i><i style="height:95%"></i>
-                      <i style="height:71%"></i><i style="height:88%"></i><i style="height:63%"></i>
-                    </div>
+                <div class="dashboard-stats" id="demo-stats" aria-live="polite">
+                  <div class="dashboard-stat"><span>Atletas ativos</span><strong>32</strong><small class="positive">Jogadores cadastrados</small></div>
+                  <div class="dashboard-stat"><span>Mensalidades pagas</span><strong>26/32</strong><small>Controle do mês</small></div>
+                  <div class="dashboard-stat"><span>Saldo atual</span><strong>R$ 850</strong><small class="positive">Receitas menos despesas</small></div>
+                </div>
+                <div class="dash-bottom">
+                  <div class="dash-panel chart-panel">
+                    <div class="dash-panel-title"><span id="demo-chart-title">Participação nos jogos</span><small>Últimos jogos</small></div>
+                    <div class="chart-area" aria-hidden="true"><div class="chart-grid"></div><div class="bar-row">
+                      <div class="bar-pair"><i style="--h:62%"></i><i style="--h:43%"></i></div>
+                      <div class="bar-pair"><i style="--h:80%"></i><i style="--h:55%"></i></div>
+                      <div class="bar-pair"><i style="--h:69%"></i><i style="--h:47%"></i></div>
+                      <div class="bar-pair"><i style="--h:93%"></i><i style="--h:68%"></i></div>
+                      <div class="bar-pair"><i style="--h:85%"></i><i style="--h:60%"></i></div>
+                    </div></div>
+                    <div class="chart-labels"><span>J1</span><span>J2</span><span>J3</span><span>J4</span><span>J5</span></div>
                   </div>
-                  <div class="payments-card">
-                    <div class="card-title"><b>Últimos pagamentos</b><span>Ver todos</span></div>
-                    <p><span>Mensalidade - Sub 15</span><b>R$ 250</b></p>
-                    <p><span>Patrocínio</span><b>R$ 1.000</b></p>
-                    <p><span>Mensalidade - Principal</span><b>R$ 300</b></p>
-                    <p><span>Inscrição</span><b>R$ 450</b></p>
+                  <div class="dash-panel next-game">
+                    <span class="dash-panel-title">Próximo jogo</span>
+                    <span class="game-status"><i></i> Confirmações</span>
+                    <strong id="demo-presence">18 de 22</strong>
+                    <div class="progress-track"><span id="demo-progress"></span></div>
+                    <span class="game-foot">Presenças confirmadas</span>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div class="floating-card">
-            <span>✓</span>
-            <div>
-              <b>Gestão centralizada</b>
-              <small>Tudo em um só lugar.</small>
-            </div>
-           </div>
-          </div>
+          <div class="visual-footer"><span>Representação ilustrativa dos recursos.</span><div class="floating-card"><span class="check-circle" aria-hidden="true">✓</span><div><strong>Gestão centralizada</strong><small>Tudo em um só lugar.</small></div></div></div>
         </div>
       </div>
-
     </section>
 
-    <section class="strip">
-      <div class="container strip-items">
-        <span>Equipes</span><i></i><span>Turmas</span><i></i><span>Clubes</span><i></i><span>Campeonatos</span><i></i><span>Associações</span><i></i><span>Escolinhas</span>
+    <div class="capability-strip">
+      <div class="container capability-inner"><span>Atletas</span><span>Jogos e presenças</span><span>Finanças</span><span>Competições</span><span>Relatórios</span></div>
+    </div>
+
+    <section class="section solutions" id="solucoes" aria-labelledby="solutions-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow light-eyebrow"><span class="signal"></span> Soluções SYNGEST</p>
+          <h2 id="solutions-title">Um sistema para quem faz o futebol acontecer.</h2>
+          <p>Escolha a gestão que faz sentido para a sua realidade. Cada modo reúne os recursos que você precisa para organizar o dia a dia.</p>
+        </div>
+        <div class="solution-grid">
+          <article class="solution-card solution-blue">
+            <div class="solution-top"><span class="solution-icon" aria-hidden="true">▦</span><span class="solution-type">TURMAS DE FUTEBOL</span></div>
+            <h3>Gestão de mensalistas</h3>
+            <p>Organize o seu rachão, grupo ou turma de futebol sem depender de planilhas e mensagens espalhadas.</p>
+            <ul class="check-list"><li>Controle de mensalidades e inadimplência</li><li>Confirmação de presença e organização de jogos</li><li>Receitas, despesas e histórico financeiro</li><li>Participações, avaliações e ranking</li></ul>
+            <a href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20solicitar%20uma%20demonstra%C3%A7%C3%A3o%20da%20gest%C3%A3o%20de%20mensalistas." data-demo="mensalistas" target="_blank" rel="noopener noreferrer" class="solution-link">Conhecer gestão de mensalistas <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="solution-card solution-team">
+            <div class="solution-top"><span class="solution-icon" aria-hidden="true">✦</span><span class="solution-type">FUTEBOL AMADOR</span></div>
+            <h3>Gestão de equipes amadoras</h3>
+            <p>Centralize informações da equipe e acompanhe atletas, partidas e competições durante a temporada.</p>
+            <ul class="check-list"><li>Cadastro e organização do elenco</li><li>Jogos, placares e histórico de partidas</li><li>Competições e atletas inscritos</li><li>Finanças da equipe e súmulas manuais</li></ul>
+            <a href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20solicitar%20uma%20demonstra%C3%A7%C3%A3o%20da%20gest%C3%A3o%20de%20equipes%20amadoras." data-demo="equipe" target="_blank" rel="noopener noreferrer" class="solution-link">Conhecer gestão de equipes <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="solucoes">
+    <section class="section features-section" id="recursos" aria-labelledby="features-title">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow"><span></span> UMA PLATAFORMA COMPLETA</span>
-          <h2>Tudo o que sua operação esportiva precisa.</h2>
-          <p>Organize a rotina, tenha mais controle e tome decisões com informações centralizadas.</p>
+          <p class="eyebrow light-eyebrow"><span class="signal"></span> Recursos da plataforma</p>
+          <h2 id="features-title">Mais tempo para o futebol. Menos trabalho com a organização.</h2>
+          <p>Informações centralizadas, rotinas mais claras e uma visão organizada do que acontece com a sua turma ou equipe.</p>
         </div>
         <div class="feature-grid">
-          <article class="feature">
-            <div class="icon">♙</div><h3>Equipes e atletas</h3><p>Cadastre atletas, organize equipes, acompanhe informações e mantenha tudo atualizado.</p>
-          </article>
-          <article class="feature">
-            <div class="icon">◫</div><h3>Turmas e categorias</h3><p>Tenha uma visão organizada das suas turmas, categorias e participantes.</p>
-          </article>
-          <article class="feature">
-            <div class="icon">R$</div><h3>Financeiro</h3><p>Controle pagamentos, receitas, despesas e resultados da operação.</p>
-          </article>
-          <article class="feature">
-            <div class="icon">🏆</div><h3>Campeonatos</h3><p>Estruture competições, equipes, jogos, resultados e informações do evento.</p>
-          </article>
-          <article class="feature">
-            <div class="icon">▥</div><h3>Relatórios</h3><p>Transforme dados da sua operação em informações para acompanhar desempenho.</p>
-          </article>
-          <article class="feature">
-            <div class="icon">⚙</div><h3>Gestão centralizada</h3><p>Reduza planilhas e informações espalhadas. Tenha uma única plataforma para sua gestão.</p>
-          </article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">♙</span><h3>Gestão de atletas</h3><p>Cadastre jogadores e mantenha as informações e o histórico dos participantes organizados.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">▣</span><h3>Jogos e presenças</h3><p>Organize partidas, acompanhe confirmações e registre os resultados e participantes.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">R$</span><h3>Controle financeiro</h3><p>Acompanhe entradas, saídas e saldo. Nas turmas de mensalistas, controle também as mensalidades.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">★</span><h3>Competições</h3><p>Na gestão de equipes amadoras, vincule atletas e organize informações de competições e jogos.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">▥</span><h3>Relatórios e indicadores</h3><p>Consulte os indicadores disponíveis para acompanhar sua operação e tomar decisões com clareza.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">✓</span><h3>Perfis de acesso</h3><p>Separe as responsabilidades de administradores e jogadores, conforme as permissões do sistema.</p></article>
         </div>
       </div>
     </section>
 
+    <section class="section how-section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container how-grid">
+        <div class="how-copy">
+          <p class="eyebrow"><span class="signal"></span> Como funciona</p>
+          <h2 id="how-title">A organização começa antes do apito inicial.</h2>
+          <p>Conheça a plataforma, escolha o modo de gestão e leve as informações que você já controla manualmente para um ambiente organizado.</p>
+          <a class="button button-primary" data-demo href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Conversar sobre a SYNGEST <span aria-hidden="true">↗</span></a>
+        </div>
+        <ol class="steps">
+          <li><span class="step-num">1</span><div><h3>Conheça a plataforma</h3><p>Solicite uma demonstração e veja os recursos para sua modalidade de gestão.</p></div></li>
+          <li><span class="step-num">2</span><div><h3>Organize seus cadastros</h3><p>Centralize atletas, informações da turma e configurações da sua gestão.</p></div></li>
+          <li><span class="step-num">3</span><div><h3>Acompanhe o dia a dia</h3><p>Registre jogos e finanças, consulte os indicadores e mantenha seu histórico acessível.</p></div></li>
+        </ol>
+      </div>
+    </section>
 
-    <section class="section how-section" id="como-funciona">
-      <div class="container">
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
         <div class="section-heading">
-          <span class="eyebrow"><span></span> COMO FUNCIONA</span>
-          <h2>Da organização à decisão, tudo mais simples.</h2>
-          <p>Uma jornada pensada para reduzir tarefas manuais e deixar sua gestão mais clara.</p>
+          <p class="eyebrow light-eyebrow"><span class="signal"></span> Dúvidas frequentes</p>
+          <h2 id="faq-title">Quer conhecer melhor a SYNGEST?</h2>
+          <p>Se sua dúvida não estiver aqui, converse diretamente com a nossa equipe pelo WhatsApp.</p>
         </div>
-        <div class="steps-grid">
-          <article class="step"><div class="step-number">01</div><div class="step-icon">+</div><h3>Cadastre</h3><p>Organize equipes, atletas, categorias e as informações da sua operação.</p></article>
-          <article class="step"><div class="step-number">02</div><div class="step-icon">↔</div><h3>Centralize</h3><p>Reúna pagamentos, despesas, jogos, campeonatos e processos em um só lugar.</p></article>
-          <article class="step"><div class="step-number">03</div><div class="step-icon">◌</div><h3>Acompanhe</h3><p>Tenha uma visão clara da operação e acompanhe o que realmente importa.</p></article>
-          <article class="step"><div class="step-number">04</div><div class="step-icon">↗</div><h3>Evolua</h3><p>Use informações organizadas para tomar decisões melhores e crescer.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark-section" id="beneficios">
-      <div class="container benefits-grid">
-        <div>
-          <span class="eyebrow"><span></span> POR QUE SYNGEST?</span>
-          <h2>Menos complicação.<br><strong>Mais controle.</strong></h2>
-          <p>Construímos a SYNGEST para quem precisa administrar o esporte sem transformar a gestão em um problema.</p>
-        </div>
-        <div class="benefit-list">
-          <div><b>01</b><div><h3>Centralização</h3><p>Informações importantes em um único ambiente.</p></div></div>
-          <div><b>02</b><div><h3>Organização</h3><p>Processos mais claros e uma rotina mais eficiente.</p></div></div>
-          <div><b>03</b><div><h3>Visão</h3><p>Dados que ajudam você a entender o que está acontecendo.</p></div></div>
-          <div><b>04</b><div><h3>Escalabilidade</h3><p>Uma plataforma pensada para acompanhar o crescimento da sua operação.</p></div></div>
+        <div class="faq-items">
+          <details><summary>Para quem a SYNGEST é indicada?</summary><p>Para responsáveis por turmas de futebol, grupos de mensalistas e equipes amadoras que querem centralizar sua organização esportiva.</p></details>
+          <details><summary>Preciso instalar algum programa?</summary><p>Não. A plataforma é acessada pela internet, pelo navegador. A experiência pode variar conforme o dispositivo.</p></details>
+          <details><summary>Posso controlar os pagamentos da minha turma?</summary><p>Sim. No modo de mensalistas, é possível registrar mensalidades e consultar os controles financeiros disponíveis. A plataforma não deve ser confundida com um serviço bancário ou de cobrança automática.</p></details>
+          <details><summary>Como conheço os planos e condições?</summary><p>Solicite uma demonstração pelo WhatsApp para conhecer a plataforma e conversar sobre as condições de contratação.</p></details>
         </div>
       </div>
     </section>
 
-
-<section class="section ecosystem-section" id="publico">
-  <div class="container">
-    <div class="section-heading ecosystem-heading">
-      <span class="eyebrow">
-        <span></span> RECURSOS DA PLATAFORMA
-      </span>
-
-      <h2>O controle da sua gestão esportiva em um só lugar.</h2>
-
-      <p>
-        Organize atletas, acompanhe jogos, controle as finanças
-        e utilize informações para administrar sua turma esportiva
-        com mais clareza e organização.
-      </p>
-    </div>
-
-    <div class="ecosystem-grid">
-      <article class="ecosystem-card">
-        <div class="eco-icon">♙</div>
-        <div>
-          <h3>Atletas e turmas</h3>
-          <p>
-            Cadastre jogadores, organize participantes e mantenha
-            as informações da sua turma centralizadas.
-          </p>
+    <section class="final-section">
+      <div class="container">
+        <div class="final-cta">
+          <div><p class="eyebrow"><span class="signal"></span> Comece por uma conversa</p><h2>O próximo passo da sua gestão começa aqui.</h2><p>Conheça a plataforma por dentro e descubra como a SYNGEST pode ajudar a organizar seu futebol.</p></div>
+          <a class="button button-primary" data-demo href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Solicitar demonstração <span aria-hidden="true">↗</span></a>
         </div>
-      </article>
-
-      <article class="ecosystem-card">
-        <div class="eco-icon">⚽</div>
-        <div>
-          <h3>Jogos e presenças</h3>
-          <p>
-            Organize partidas, acompanhe confirmações de presença
-            e mantenha o histórico dos jogos.
-          </p>
-        </div>
-      </article>
-
-      <article class="ecosystem-card">
-        <div class="eco-icon">R$</div>
-        <div>
-          <h3>Gestão financeira</h3>
-          <p>
-            Controle mensalidades, receitas, despesas e resultados
-            financeiros da sua operação.
-          </p>
-        </div>
-      </article>
-
-      <article class="ecosystem-card">
-        <div class="eco-icon">▥</div>
-        <div>
-          <h3>Relatórios e indicadores</h3>
-          <p>
-            Acompanhe informações da turma e utilize os indicadores
-            disponíveis para apoiar suas decisões.
-          </p>
-        </div>
-      </article>
-
-      <article class="ecosystem-card">
-        <div class="eco-icon">✓</div>
-        <div>
-          <h3>Usuários e permissões</h3>
-          <p>
-            Organize o acesso à plataforma de acordo com as
-            permissões configuradas para cada usuário.
-          </p>
-        </div>
-      </article>
-
-      <article class="ecosystem-card">
-        <div class="eco-icon">★</div>
-        <div>
-          <h3>Avaliações e rankings</h3>
-          <p>
-            Utilize os recursos disponíveis de avaliação e
-            classificação para acompanhar os participantes.
-          </p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-
-    <section class="cta-section" id="sobre">
-      <div class="container cta-box">
-        <div>
-          <span class="eyebrow"><span></span> SYNGEST</span>
-          <h2>Tecnologia que conecta a gestão esportiva.</h2>
-          <p>Uma nova forma de organizar pessoas, equipes e operações esportivas — com espaço para crescer junto com o seu negócio.</p>
-        </div>
-        
-<div class="cta-actions">
-  <a
-    class="btn btn-primary"
-    href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Solicitar demonstração →
-  </a>
-</div>
-
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div><div class="footer-brand">SYNGEST</div><p>Tecnologia que conecta a gestão esportiva.</p></div>
-      <div><small>© 2026 SYNGEST. Todos os direitos reservados.</small></div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a href="#topo" class="footer-brand">SYNGEST</a><p>Tecnologia que conecta a gestão esportiva.</p></div>
+      <nav aria-label="Links do rodapé"><a href="#solucoes">Soluções</a><a href="#recursos">Recursos</a><a href="https://wa.me/5546999754900?text=Ol%C3%A1%21%20Conheci%20a%20SYNGEST%20pelo%20site%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma%20e%20solicitar%20uma%20demonstra%C3%A7%C3%A3o." data-demo target="_blank" rel="noopener noreferrer">Contato</a><a href="https://sistema-futebol-front.onrender.com/" target="_blank" rel="noopener noreferrer">Acessar sistema ↗</a></nav>
+      <small>© <span id="year">2026</span> SYNGEST. Todos os direitos reservados.</small>
     </div>
   </footer>
-
-  <script>
-    const btn = document.querySelector('.menu-btn');
-    const nav = document.querySelector('.desktop-nav');
-    btn?.addEventListener('click', () => nav.classList.toggle('open'));
-    document.querySelectorAll('.desktop-nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
-  </script>
 </body>
 </html>
